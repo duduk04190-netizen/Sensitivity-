@@ -1,5 +1,5 @@
 # FF Headshot Panel
-
+ 
 Free Fire headshot overlay mod — gesture injection via Accessibility Service + Shizuku.
 
 ## How to Build (GitHub Actions)
