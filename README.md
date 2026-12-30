@@ -14,7 +14,7 @@ Free Fire headshot overlay mod — gesture injection via Accessibility Service +
 2. Install the APK
 3. Grant every permission on the first screen
 
-## Permissions Needed
+## Permissions Needed 
 
 | Permission | Why |
 |---|---|
